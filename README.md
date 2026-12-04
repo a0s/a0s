@@ -1,6 +1,6 @@
 # Anton Osenenko
 
-Platform engineer in Warsaw with 15+ years of backend and infrastructure behind me
+AI-Native Platform Engineer in Warsaw with 15+ years of backend and infrastructure behind me
 (AWS, Kubernetes, Terraform, Ruby). These days I mostly work with AI coding agents,
 and I'm good at getting them to do real work: I run Claude Code and Codex in parallel
 across many repos and write the tooling that keeps them in line.
